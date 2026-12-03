@@ -15,7 +15,7 @@ declaration_uri = "https://example.org/httk/workflows-examples/declarations/subw
 declaration_file = "declaration.json"
 # The child's requirements are checked when its own job is created and
 # claimed; the parent only needs what its own runner uses.
-requires = ["httk-workflow>=2.1.1"]
+requires = ["httk-workflow>=2.1.5"]
 
 [workflow.runner]
 entry = "run.py"

@@ -8,7 +8,7 @@ name = "examples.chain"
 description = "call a Rust workflow that calls a Python workflow, and finish their trail"
 declaration_uri = "https://example.org/httk/workflows-examples/declarations/chain"
 declaration_file = "declaration.json"
-requires = ["httk-workflow>=2.1.1"]
+requires = ["httk-workflow>=2.1.5"]
 
 [workflow.runner]
 entry = "run.py"

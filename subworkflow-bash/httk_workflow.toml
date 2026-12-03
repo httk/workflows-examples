@@ -11,7 +11,7 @@ name = "examples.subworkflow-bash"
 description = "call another workflow once per value, gather the calls, and add up their results, in Bash"
 declaration_uri = "https://example.org/httk/workflows-examples/declarations/subworkflow-bash"
 declaration_file = "declaration.json"
-requires = ["httk-workflow>=2.1.1"]
+requires = ["httk-workflow>=2.1.5"]
 
 [workflow.runner]
 entry = "run.sh"

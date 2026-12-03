@@ -9,7 +9,7 @@ description = "count the words of a text in one step, report on them in the next
 # ../two-step/httk_workflow.toml explains what it is for.
 declaration_uri = "https://example.org/httk/workflows-examples/declarations/two-step-bash"
 declaration_file = "declaration.json"
-requires = ["httk-workflow>=2.1.1"]
+requires = ["httk-workflow>=2.1.5"]
 
 [workflow.runner]
 entry = "run.sh"
