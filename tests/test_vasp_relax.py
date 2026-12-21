@@ -119,7 +119,8 @@ def test_a_structure_object_and_a_cif_file_are_accepted(tmp_path: Path, director
     httk.core.save(structure, cif)
     workspace = mock_vasp_workspace(tmp_path / "workspace")
     for value in (structure, str(cif)):
-        ref, payload = run_one(workspace, REPO_ROOT / directory, inputs={"structure": value})
+        # Both jobs take the structure's tag; the second is a deliberate duplicate.
+        ref, payload = run_one(workspace, REPO_ROOT / directory, inputs={"structure": value}, duplicate_tag="allow")
         assert ref.state == "succeeded"
         assert (payload / "files" / "POSCAR").read_text(encoding="utf-8").splitlines()[5].split() == ["Si"]
 
