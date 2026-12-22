@@ -11,7 +11,7 @@ name = "examples.hello"
 description = "write a greeting to a file: the smallest possible workflow"
 # The minimum distribution versions this workflow needs, checked when a job
 # is created and again when a manager claims it.
-requires = ["httk-workflow>=2.1.5"]
+requires = ["httk-workflow>=2.1.7"]
 
 [workflow.runner]
 # The executable in this directory that the manager runs; here a Python

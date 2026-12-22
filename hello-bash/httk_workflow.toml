@@ -5,7 +5,7 @@
 [workflow]
 name = "examples.hello-bash"
 description = "write a greeting to a file, in Bash"
-requires = ["httk-workflow>=2.1.5"]
+requires = ["httk-workflow>=2.1.7"]
 
 [workflow.runner]
 entry = "run.sh"

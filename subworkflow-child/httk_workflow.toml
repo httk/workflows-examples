@@ -13,7 +13,7 @@ description = "write the square root of one non-negative number to root.txt"
 # created it.
 declaration_uri = "https://example.org/httk/workflows-examples/declarations/subworkflow-child"
 declaration_file = "declaration.json"
-requires = ["httk-workflow>=2.1.5"]
+requires = ["httk-workflow>=2.1.7"]
 
 [workflow.runner]
 entry = "run.py"

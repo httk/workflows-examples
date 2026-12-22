@@ -8,7 +8,7 @@ name = "ase.static"
 description = "evaluate the total energy and the site forces of one structure with an ASE calculator"
 # ASE is needed where the job runs; httk-atomistic writes a structure object
 # given as the input into POSCAR at submission.
-requires = ["httk-workflow>=2.1.5", "httk-core>=2.1.5", "httk-atomistic>=2.1.5", "ase>=3.22"]
+requires = ["httk-workflow>=2.1.7", "httk-core>=2.1.7", "httk-atomistic>=2.1.7", "ase>=3.22"]
 
 [workflow.runner]
 entry = "run.py"

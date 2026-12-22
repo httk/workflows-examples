@@ -4,7 +4,7 @@
 [workflow]
 name = "examples.compose"
 description = "call another workflow, wait for it, and use its result"
-requires = ["httk-workflow>=2.1.5"]
+requires = ["httk-workflow>=2.1.7"]
 
 [workflow.runner]
 entry = "run.py"
